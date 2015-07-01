@@ -1,1 +1,1 @@
-Welcome to the ConfiguratorLUK wiki!
+#Welcome to the V²Configurator wiki!
