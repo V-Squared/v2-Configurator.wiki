@@ -223,11 +223,15 @@ Install XAMPP on Lukas' development computer. Make the folder structure identica
 ## Standardized parts data structure
 **Benefits:** It makes everything easy: Short and reusable code, short documentation, fast implementation, fast learning.
 
-**How to:** All configurator data is in one folder on the server. Every part has a correspnding parts folder in the configurator folder. Each part in the configurator has 6 (foldaway) standard elements: ( 1. Comparison Table | 2. Advice | 3. Gallery | 4. Your Choice | 5. Datasheet | 6. Interfaces ). Each element has again its corresponding folder within the corresponding parts folder. In the most simple implementation, this folder contains the HTML content as .html file. It will be simply included in the configurator in the right place. The parts folder can contain supporting files, such as visuals.
+**How to:** All configurator data is in one folder on the server. Every part has a corresponding parts folder in the configurator folder. Each part in the configurator has 6 (foldaway) standard elements: ( 1. Comparison Table | 2. Advice | 3. Gallery | 4. Your Choice | 5. Datasheet | 6. Interfaces ). Each element has again its corresponding folder within the corresponding parts folder. In the most simple implementation, this folder contains the HTML content as .html file. It will be simply included in the configurator in the right place. The parts folder can contain supporting files, such as visuals.
 
-Configurator Examples
-===================
 
+# Reference
+## Management
+- [V²Trello►V²Configurator►Simplicity is key](https://trello.com/c/eaLUI4wl/15-ntro-v-configurator-v0-1-aka-simplicity-is-key)
+
+
+## Configurator Examples
 - [Mac Mini Configurator](http://store.apple.com/us/buy-mac/mac-mini?product=MGEM2LL/A&step=config#hardware)
 - [Cirrus7-One Configurator](http://www.cirrus7.com/mini-desktop/cirrus7-one.html?options=cart)
 - [Puget System ►EchoII Configurator](http://www.pugetsystems.com/nav/echo/II/customize.php)
