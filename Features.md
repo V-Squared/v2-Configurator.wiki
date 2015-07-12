@@ -1,5 +1,5 @@
 # Features Overview
-
+→ [Features Overview](https://github.com/V-Squared/v2-Configurator/wiki#feature-overview)
 
 # Features in detail
 
