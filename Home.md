@@ -54,7 +54,19 @@ V²Configurator assists your visitor in choosing configuration options. Each opt
 # License and Collaboration
 GNU GPL V2. It means you can use it for your private and commercial projects at no cost. You are encouraged to make improvements to the code. In the words of Linus Torvalds: You are invited to take from this Community and in return you need to give back. If you make improvements of general use, please be so kind to do so by GitHub Fork and subsequent Pull Request. We will work with you to include your new feature. This will also safe you time down the road. Once we come out with a new version and a feature you like, you do not need to add your improvement again.
 
-
+# Table of Content
+- [Demo](https://github.com/V-Squared/v2-Configurator/wiki/Demo)
+- [Features](https://github.com/V-Squared/v2-Configurator/wiki/Features)
+- [User's Manual](https://github.com/V-Squared/v2-Configurator/wiki/User%27s-Manual)
+- [Admin's Manual](https://github.com/V-Squared/v2-Configurator/wiki/Admin-Manual)
+- [Contributor's Manual](https://github.com/V-Squared/v2-Configurator/wiki/Contributor-Manual)
+- [Maintainer's Manual](https://github.com/V-Squared/v2-Configurator/wiki/Maintainer-Manual)
+- [Project Management](https://github.com/V-Squared/v2-Configurator/wiki/Project-Management)
+- [Releases](https://github.com/V-Squared/v2-Configurator/wiki/Releases)
+- [Architecture](https://github.com/V-Squared/v2-Configurator/wiki/Architecture)
+- [End-to-End Examples](https://github.com/V-Squared/v2-Configurator/wiki/End-to-End-Examples)
+- [The Team](https://github.com/V-Squared/v2-Configurator/wiki/The-Team)
+- [FAQ](https://github.com/V-Squared/v2-Configurator/wiki/FAQ)
 
 # Reference
 - [V²Trello►V²Configurator►Wiki►Home](https://trello.com/c/cJyjLUVe/100-wiki-home)
