@@ -1,1 +1,1 @@
-* [Architecture](Architecture.md)
+* [Architecture](wiki/Architecture.md)
