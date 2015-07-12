@@ -194,36 +194,7 @@ As succinct as possible, as structured as possible and as much as is needed. Cur
 Lets not create redundancy! Product information is offered in the Indiegogo Campaign and in more depth on the product pages.
 
 
-Development in Stages
-====================
-This is a big project. We break it down into stages → https://trello.com/c/8yBXz2lR/169-stages-vidock-mini-configurator. Once everybody agrees to this new configurator project description, we will need to update the stages. Right now just take away the idea that we will not build in all features in one shot.
 
-
-The Configurator in the big picture
-===========================
-This year ViCase (formerly known as ViDock Mini) will be our big and possibly only money maker. We are focusing all our energy into ViCase. The configurator is very important to the success of ViCase.
-
-The configurator is not a replacement to our online shop. It is an addition to the shop. It works the same way as we use it now to be an addition to the cart system of Indiegogo. After you configure your computer you have a cart. You then can check out the cart either with Indiegogo or later with our own shop. With one press of a button you transfer all items in the configurator cart into the shop cart.
-
-
-Keeping the project manageable
-================
-## Problems
-
-**Complexity:** The configurator code is already 1000 lines and this is just the beginning. Complexity will become a problem if we do not improve the structure.
-
-**Separating code from content:** Right now HC writes content in Trello and Lukas adds it in the code. This is inefficient for both. It will get even more inefficient with increased size and finally it will get 100% inefficient for Lukas once coding is finished but content needs to be maintained.
-
-## Solution: Content in external HTML
-Separation of code and content is done by placing all content in folders in HTML files. This way Hubert (Product Marketing) can work on content without bothering Lukas (Software Development). 
-
-## Development platform
-Install XAMPP on Lukas' development computer. Make the folder structure identical to that on the /beta/ site. Make links relative. This way the whole project can be transferred to the production server without any change.
-
-## Standardized parts data structure
-**Benefits:** It makes everything easy: Short and reusable code, short documentation, fast implementation, fast learning.
-
-**How to:** All configurator data is in one folder on the server. Every part has a corresponding parts folder in the configurator folder. Each part in the configurator has 6 (foldaway) standard elements: ( 1. Comparison Table | 2. Advice | 3. Gallery | 4. Your Choice | 5. Datasheet | 6. Interfaces ). Each element has again its corresponding folder within the corresponding parts folder. In the most simple implementation, this folder contains the HTML content as .html file. It will be simply included in the configurator in the right place. The parts folder can contain supporting files, such as visuals.
 
 
 # Reference
