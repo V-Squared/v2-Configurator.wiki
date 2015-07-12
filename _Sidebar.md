@@ -1,1 +1,1 @@
-* [Architecture](wiki/Architecture.md)
+* [Architecture](https://github.com/V-Squared/v2-Configurator/wiki/Architecture)
