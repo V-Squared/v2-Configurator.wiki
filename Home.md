@@ -39,6 +39,9 @@ This is the official documentation to the V²Configurator Project. At this time 
 - Shipping Cost Calculator (Shipping | VAT | Customs | Countries)
 - Multiple 3rd Party Shops
 
+## Features in detail
+→ [Features in detail](https://github.com/V-Squared/v2-Configurator/wiki/Features#features-in-detail)
+
 # Hello World in under 5 minutes
 Our Mission is to provide you a light weight, well documented and richly featured Configurator. The proof is in the pudding. Find it our for yourself to have your own hosted Configurator with your Products on it in under 5 minutes → [Hello World in under 5 minutes](https://github.com/V-Squared/v2-Configurator/wiki/Demo#hello-world-in-under-5-min)
 
