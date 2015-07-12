@@ -4,4 +4,4 @@
 
 
 # Reference
-- [ViTrello►V²Configurator►Wiki►Home](https://trello.com/c/cJyjLUVe/100-wiki-home)
+- [V²Trello►V²Configurator►Wiki►Home](https://trello.com/c/cJyjLUVe/100-wiki-home)
