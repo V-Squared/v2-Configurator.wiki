@@ -12,9 +12,3 @@
 - [End-to-End Examples](https://github.com/V-Squared/v2-Configurator/wiki/End-to-End-Examples)
 - [The Team](https://github.com/V-Squared/v2-Configurator/wiki/The-Team)
 - [FAQ](https://github.com/V-Squared/v2-Configurator/wiki/FAQ)
-
-
-
-
-
-* [Architecture](https://github.com/V-Squared/v2-Configurator/wiki/Architecture)
