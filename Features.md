@@ -1,4 +1,52 @@
-# Key Features
+# Feature Overview
+
+## Developed Features
+- Assist Shop visitors in Configurations
+- Part Dependencies (customizable without coding)
+- Lightweight (HTML5 + CSS3 + JS)
+   - **No** PHP, **No** MySQL 
+- Full Customization without coding
+- Easy to Install. Your own Configurator will work in under 5 min
+- Compatible with GitHub Pages, Joomla, WordPress, etc ...
+- Single click ready made configs
+- Own and 3rd Party parts
+- Price Calculations
+- Check Out (Own Parts and 3rd Party Parts)
+- Build in Gallery
+- Build in Data Sheets
+- Build in Comparison Tables
+- Fully responsive. Works on: ( Mobile | Tablet | Notebook | Desktop )
+- Flexible, common structure
+   - Configurator Hierarchy: 
+      - Product ►Part ►Option
+   - Part Sub Sections (each can be disabled)
+      - Choice
+      - Comparison Table
+      - Advice
+      - Gallery
+      - Datasheet
+
+## Features in Development
+- Multi Language Support
+- Multiple 3rd. Party Shops
+- Shipping Cost Calculator (Shipping | VAT | Customs | Countries)
+- Multiple 3rd Party Shops
+
+
+
+# Features in detail
+
+## Assist Shop visitors in Configurations
+V²Configurator assists visitors of your site / shop in choosing configuration options. Each option may have lots of information, such as pictures, data sheet, advice, etc, yet the configurator keeps a clean and simple UI thanks to the collapsible presentation. 
+
+## Part Dependencies
+Example: If customer chose Part A1 then part B2 is not available, but if he chooses part A2 than part B2 is available., e.g. you pick the small case and then the big heat sink option is disabled, as it does not fit. 
+
+## Single click ready made configs
+The customer can choose from a list of ready made configs. With a single click he can build a fully working configuration, that he can buy as is, or continue tweaking.
+
+## Own and 3rd Party parts
+Sometimes a fully working configuration need third party parts. E.g. we sell computer enclosures. But to give the customer the capability to understand total cost of the computer, our ready configs include third party parts, such as motherboard and CPU. Our summary are split into our shopping cart and third party cart.
 
 ## Full customization without coding
 - Company Name, Logo, Product Names, Data Sheet content, etc... all can be customized for your needs in one Jason file
