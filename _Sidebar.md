@@ -2,6 +2,7 @@
 - [Home / Introduction](https://github.com/V-Squared/v2-Configurator/wiki)
 - [Demo](https://github.com/V-Squared/v2-Configurator/wiki/Demo)
 - [Features](https://github.com/V-Squared/v2-Configurator/wiki/Features)
+- [Simplicity is key](https://github.com/V-Squared/v2-Configurator/wiki/Simplicity-is-key)
 - [User's Manual](https://github.com/V-Squared/v2-Configurator/wiki/User%27s-Manual)
 - [Admin's Manual](https://github.com/V-Squared/v2-Configurator/wiki/Admin-Manual)
 - [Contributor's Manual](https://github.com/V-Squared/v2-Configurator/wiki/Contributor-Manual)
