@@ -1,8 +1,22 @@
-Simplicity is key
-========
+## Simplicity is key
+
+The key mission of a configurator is to make putting together a system really easy for the customer, whereas without the configurator he would be lost.
+
+This is a tough to reach goal, but if you fail sails will plunge.
+
+
+## Principles of Simplicity explained via Case Study
+In this chapter we describe the design goals of the Configurator and how to help the user by the Case Study of ViCase:
+
+### The ViCase Case Study
+ViCase is a DIY Computer Case that the customer can configure. ViCase itself has lots of configuration options. It also comes with complex accessories, that again have lots of options. And to make things even more complicated, a DIY Computer Case without all the computer parts such as CPU and memory is useless. So to lower the entry barrier the ViCase Configurator even offers configurations for third party PC parts. Since users need computer at different performance and cost breaks, there is a list of read made configurations available, to get the user started. It is always easier to modify a base configuration than to build a configuration from scratch.
+
 Traditionally, putting together a fully custom build Computer was complicated and as such it was reserved either for experts or for those who bring a lot of time to learn the specific know how. 
 
-The ViDock Mini configurator instead allows anybody with basic computer knowledge to put together their own system thanks to:
+The V²Configurator with the ViCase Jason file instead allows anybody with basic computer knowledge to put together their own computer system thanks to:
+
+
+## 16 Principles that make using the V²Configurator easy
 
 1. Ready made configurations
 2. Reducing the number of choices to a manageable number
@@ -18,19 +32,31 @@ The ViDock Mini configurator instead allows anybody with basic computer knowledg
 12. Powerful Summary
 13. Shipping Costs
 14. Check Out
+15. Elegant and functional Layout
+16. Guides to creating content
 
 
 ## 1. Ready made configurations
-We will implement Ready Made Configurations only in stage 2. Once available it will be the first thing the customer uses in the configurator.
+Ready Made Configurations is the first thing the customer uses in the configurator. 
 
-The customer knows what he wants to use the computer for. So we structure all offerings into 8 Use Cases, and within each use case there are different Computer types.
+### 4 Choices
 
-- **Example for Use Cases:** Photography, Gaming
-- **Computer Types in Photo:** Workstation, Power Workstation, Server, Presenter
+When a customer wants to buy a computer, he has a concrete idea about the performance / price break. We offer for choices:
 
-Ideally the customer is done with one button click. For the rest he can double check the parts of the configuration, or possibly tweak them. The Summary makes this check especially fast.
+1. Entry Level Performance
+2. High Performance
+3. Ultra Performance
+4. Extreme Performance
 
-For more details → https://trello.com/c/fJIG7M50/118-ready-made-configurations
+If the customer knows what level he need and he does not want to further customize he is done with one click. The Summary makes it fast to check what he got and to check out.
+
+For most users of course the Ready Made Config is the starting point of customization.
+
+### Comparison Table
+Compares the features of the 4 Choices
+
+### Advice
+Gives advice to the less experienced users which performance level is right for her.
 
 We should smartly use the method of implementation of this feature so we can reuse it in → "11. Save configurations"
 
@@ -172,8 +198,7 @@ This is implemented first. A sure fire way but more work for the customer is to 
 We will need this to work after campaign ends. We will continue to sell all parts in our shop. So check out will then place all items into the Village Online Shop cart. Our online shop is Virtue Mart Shop which runs on our production server and we have full access to it.
 
 
-Elegant and functional Layout
-========================
+## 15. Elegant and functional Layout
 - Use Uber Theme and Bootstrap Theme
 - Enough White Space
 - Take time to layout and review layout
@@ -181,19 +206,16 @@ Elegant and functional Layout
 - completely consistent with the rest of our new site
 
 
-Guides to creating content
-======================
+## 16. Guides to creating content
 
-## Offer Information to make decisions
+### Offer Information to make decisions
 The configurator is to put together your system. Choices have to be made. The configurator offers as much help as possible to make the choices including ready made configuration as starting point and to some people it is all they need.
 
-## Offer information on cost
+### Offer information on cost
 As succinct as possible, as structured as possible and as much as is needed. Current conclusion is to build two shopping lists: a) with us b) with 3rd party. Each item is shown as well as sub total and total. Additionally later costs for tax, customs and shipping will be shown.
 
-## Do not offer Product Information
+### Do not offer Product Information
 Lets not create redundancy! Product information is offered in the Indiegogo Campaign and in more depth on the product pages.
-
-
 
 
 
@@ -201,13 +223,3 @@ Lets not create redundancy! Product information is offered in the Indiegogo Camp
 ## Management
 - [V²Trello►V²Configurator►Simplicity is key](https://trello.com/c/eaLUI4wl/15-ntro-v-configurator-v0-1-aka-simplicity-is-key)
 
-
-## Configurator Examples
-- [Mac Mini Configurator](http://store.apple.com/us/buy-mac/mac-mini?product=MGEM2LL/A&step=config#hardware)
-- [Cirrus7-One Configurator](http://www.cirrus7.com/mini-desktop/cirrus7-one.html?options=cart)
-- [Puget System ►EchoII Configurator](http://www.pugetsystems.com/nav/echo/II/customize.php)
-- [MiniPC.de►Configurator](http://www.minipc.de/configurator/intel_mini_itx)
-- [Dell Inspiron](http://www.dell.com/us/p/inspiron-3646-small-desktop/pd?oc=fdcwnt7101h&model_id=inspiron-3646-small-desktop)
-- [Atelco PC Configurator](http://www.atelco.de/en/pcconfigurator.jsp?pcConfigurator.step.1=1)
-- [Game PC Configuration on a Mega Configurator](http://www.gamepc.com/shop/custom.asp?MSCSProfile=95385A1F52DEA1A229D5B3754205446418FA552B1566237D09849CC014A011DA19ADA2AFA2C8505C7B319D12496ED3F53FBBB4EEE67F27131A197F1CE057BF9A7DA0526AC5C578620529460C607CCDB59CE47AD3F3DCF2E810F599635875DD3A8510B5694C7280C34566A286E0BB2EAFEBF620DEFA529EEC14E96894F011FD9A61CBFDBB7682FFD5)
-- http://cpuboss.com/cpus/Intel-Core-i7-4510U-vs-Intel-Core-M-5Y70
