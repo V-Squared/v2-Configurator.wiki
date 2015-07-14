@@ -17,8 +17,9 @@ ViCase is a DIY Computer Case that the customer can configure. ViCase itself has
 
 Traditionally, putting together a fully custom build Computer was complicated and as such it was reserved either for experts or for those who bring a lot of time to learn the specific know how. 
 
-The V²Configurator with the ViCase Jason file instead allows anybody with basic computer knowledge to put together their own computer system thanks to:
+The V²Configurator with the ViCase Jason file instead allows anybody with basic computer knowledge to put together their own computer system.
 
+For more information on the Case Study ViCase → [Real World Case Study](https://github.com/V-Squared/v2-Configurator/wiki/End-to-End-Examples)
 
 ## 16 Principles that make using the V²Configurator easy
 
