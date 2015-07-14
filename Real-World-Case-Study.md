@@ -5,5 +5,7 @@ Traditionally, putting together a fully custom build Computer was complicated an
 The V²Configurator with the ViCase Jason file instead allows anybody with basic computer knowledge to put together their own computer system.
 
 
+
+
 # Reference
 - [V²Trello►V²Configurator►Wiki►Examples](https://trello.com/c/86vtGFBD/110-v-configurator-wiki-examples)
