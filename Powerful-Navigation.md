@@ -1,18 +1,34 @@
-## This Article is written based on Use Case
-Our Use Case is that of ViCase, a DIY Case and Computer. For more information → [Real World Case Study](https://github.com/V-Squared/v2-Configurator/wiki/End-to-End-Examples)
+![](https://github.com/V-Squared/v2-Art/blob/master/wiki/v2-Configurator/Navigation/v2-configurator-hello.png?raw=true)
+
+**Snapshot of V²Configurator with:**
+- products.json file loaded for ViCase
+- Ready Config selected by user
+- Ready config Chapter collapsed
+- ViCase Chapter unfolded
+
+Overview
+==========
+
+
+## Navigation explained via ViCase Case Study
+Navigation is a complex topic and I did not wanted to make it more complicated by write abstract about it. Instead I am describing the use case of using V²Configurator to configure a DIY Computer. Using this example has several benefits:
+
+1. You (the reader) is most likely familiar with computer parts
+2. I can write about what I know
+3. I can use snap-shots, since we have developed the json data already
+
+
+For more information on this use case → [Real World Case Study](https://github.com/V-Squared/v2-Configurator/wiki/End-to-End-Examples)
 
 ## Motivation to build Powerful Navigation
 
 **In short:** The new approach of the V²Configurator makes configuration of a DIY computer accessible to a much broader user base
 
-**In detail:** If we build a configurator only for Professionals, we are limiting our customer base a lot. To open ViCase to Civilians (people who have no experience in putting together a DIY computer) we need to create a new breed of Configurator: Professionals come straight to the point to select the part they want. Civilians are taken by the hand, up to the point that all choices are made for them (with the Ready-Made Configurations). And when they want to change something, all information is available at their fingertip, provided by a clean and simple user interface.
+**In detail:** If we build a configurator only for Professionals, we are limiting our customer base a lot. To open ViCase to Civilians (people who have no experience in putting together a DIY computer) we need to create a new breed of Configurator that is attractive to both DIY Professionals DIY Civilians:
 
-Finally lets not forget, that ViCase is so innovative, that we sometimes turn Professionals into Civilians. By answering their questions right there and — then in the configurator — we avoid loosing Professionals with our technical specs that may sound to good to be true!
+1. **DIY Professionals** want to be able to go straight to selecting the part they want. 
+2. **DIY Civilians** need much more guidance, up to the point that all choices are made for them once they selected a Ready Made Configuration. 
 
-
-
-Overview
-==========
 
 ## Traditional Configurators: One of three of bad choices!
 I explored many configurators. They fall into one of three categories:
@@ -31,10 +47,10 @@ Yet this is not a suitable solution for us, because Apple did not really solved 
 Once in a while you find the third kind. These configurator try to put all information at your fingertips, but the user interface became so convoluted that it is not a pleasure to use.
 
 
-## Our Target: New Choice: Have it all!
+## Aiming to offer new Choice: Have it all!
 The ViCase configurator has a configurable user interface. This way the two type of users can adjust the Configurator to suit their individual needs:
 
-### ViCase Configurator for Professionals
+### V²Configurator for Professionals
 Pros do not need much information:
 
 1. What choices are available
@@ -42,7 +58,7 @@ Pros do not need much information:
 
 This is exactly what we present by default: The two sub-sections: "Your Choice" and "Comparison Table" are unfolded by default. Everything else is folded away.
 
-### ViCase Configurator for Civilians
+### V²Configurator for Civilians
 Civilians need more information. And we put them just one click away:
 
 1. Your Choice (Radio Buttons with cost information)
@@ -65,10 +81,10 @@ We only provide information that serves to make a decision on which part to buy.
 ## Strict and clear Structure
 A clear structure is always good, but here it becomes a matter of survival. In order for the User to find a specific part, he needs to dig down three levels. If on every level there would be several options on where to find the part, his chances of finding are slim which would frustrate the user and make him leave our configurator. → So on every decision point it must be 100% clear where to drill down next to find what you are looking for.
 
-## Configure the configurator
+## Configure the V²Configurator
 Every User is different in what interests him and what not. With our configurator she can unfold items of interest and fold away items of no interest. In essence the user is configuring the configurator to his preferences.
 
-## Many ways of navigation
+## Many ways to navigate
 Good ways of navigation become very important, as there is so much content and it is mostly folded away. We committed a whole chapter to this topic in this Article → "Navigation Methods".
 
 ## Appealing Layout
@@ -159,7 +175,7 @@ This is accomplish by:
 - All visuals are carefully chosen to represent things a Civilian already knows
 - Even though visuals are a collage, they are simplified by being line art
 
-## Ready-made Configurations
+## Ready-Made Configurations
 - Yellow Attention Color invites to check out this one first
 - 8 Use Case Category visuals
 
