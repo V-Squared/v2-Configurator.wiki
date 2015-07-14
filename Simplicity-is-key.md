@@ -226,5 +226,5 @@ Lets not create redundancy! Product information is offered in the Indiegogo Camp
 
 # Reference
 ## Management
-- [V²Trello►V²Configurator►Simplicity is key](https://trello.com/c/eaLUI4wl/15-ntro-v-configurator-v0-1-aka-simplicity-is-key)
+- [V²Trello►V²Configurator►Simplicity is key](https://trello.com/c/FJK76hot/114-v-configurator-wiki-simplicity)
 
