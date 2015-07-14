@@ -9,3 +9,6 @@ This is a list of Configurators that are out there and which are inspiring. If y
 - [Atelco PC Configurator](http://www.atelco.de/en/pcconfigurator.jsp?pcConfigurator.step.1=1)
 - [Game PC Configuration on a Mega Configurator](http://www.gamepc.com/shop/custom.asp?MSCSProfile=95385A1F52DEA1A229D5B3754205446418FA552B1566237D09849CC014A011DA19ADA2AFA2C8505C7B319D12496ED3F53FBBB4EEE67F27131A197F1CE057BF9A7DA0526AC5C578620529460C607CCDB59CE47AD3F3DCF2E810F599635875DD3A8510B5694C7280C34566A286E0BB2EAFEBF620DEFA529EEC14E96894F011FD9A61CBFDBB7682FFD5)
 - http://cpuboss.com/cpus/Intel-Core-i7-4510U-vs-Intel-Core-M-5Y70
+
+# Reference
+- [V²Trello►V²Configurator►Wiki►Others](https://trello.com/c/U6AgBuvN/115-v-configurator-wiki-others)
