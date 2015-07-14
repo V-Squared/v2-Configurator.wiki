@@ -3,6 +3,7 @@
 This is the official documentation to the V²Configurator Project. At this time the Wiki is open. You are welcome to add documentation when you find it lacking. All you need to do is to be logged into your GitHub account and click the edit-button to start editing!
 
 # Demo
+![Snapshot of V²Configurator after a Ready Config was selected](https://github.com/V-Squared/v2-Art/blob/master/wiki/v2-Configurator/Navigation/v2-configurator-hello.png?raw=true)
 - [Demo of V²Configurator on GitHub Pages](http://v-squared.github.io/v2-Configurator/)
 
 # Feature Overview
