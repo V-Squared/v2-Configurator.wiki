@@ -7,6 +7,7 @@ As of July 2015 this V²Configurator is:
 - about 4000 lines of code
 - 4 contributors, now expanding to 6
 - Over 40 Articles on documentation (if you include the learning GitHub Articles)
+- Over 100 custom visuals (product specific to ViCase)
 
 ## Frequent rewrites
 For both the Code-Base and the Documentation we practice frequent rewrites / refactoring to **K**eep **i**t  **s**mall and **s**imple.
