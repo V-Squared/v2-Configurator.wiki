@@ -12,4 +12,5 @@
 - [Architecture](https://github.com/V-Squared/v2-Configurator/wiki/Architecture)
 - [Real World Case Study](https://github.com/V-Squared/v2-Configurator/wiki/End-to-End-Examples)
 - [The Team](https://github.com/V-Squared/v2-Configurator/wiki/The-Team)
+- [Other Configurators](https://github.com/V-Squared/v2-Configurator/wiki/Other-Configurators)
 - [FAQ](https://github.com/V-Squared/v2-Configurator/wiki/FAQ)
