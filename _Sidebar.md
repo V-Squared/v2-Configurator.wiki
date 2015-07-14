@@ -11,7 +11,7 @@
 - [Project Management](https://github.com/V-Squared/v2-Configurator/wiki/Project-Management)
 - [Releases](https://github.com/V-Squared/v2-Configurator/wiki/Releases)
 - [Architecture](https://github.com/V-Squared/v2-Configurator/wiki/Architecture)
-- [Real World Case Study](https://github.com/V-Squared/v2-Configurator/wiki/End-to-End-Examples)
+- [Real World Case Study](https://github.com/V-Squared/v2-Configurator/wiki/Real-World-Case-Study)
 - [The Team](https://github.com/V-Squared/v2-Configurator/wiki/The-Team)
 - [Other Configurators](https://github.com/V-Squared/v2-Configurator/wiki/Other-Configurators)
 - [FAQ](https://github.com/V-Squared/v2-Configurator/wiki/FAQ)
