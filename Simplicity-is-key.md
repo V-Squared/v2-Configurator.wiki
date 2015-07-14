@@ -5,6 +5,10 @@ The key mission of a configurator is to make putting together a system really ea
 This is a tough to reach goal, but if you fail sails will plunge.
 
 
+## These are design goals
+This Article is expressing our design goals. To be our true north in development of the V²Configurator. Not all features will be implemented yet. To understand what is already working and what not, please visit → [Releases](https://github.com/V-Squared/v2-Configurator/wiki/Releases)
+
+
 ## Principles of Simplicity explained via Case Study
 In this chapter we describe the design goals of the Configurator and how to help the user by the Case Study of ViCase:
 
