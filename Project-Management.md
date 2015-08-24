@@ -33,7 +33,34 @@ This is the philosophy to keep this project manageable:
 - Easy Contribution Workflow
 - Clean separation of Code and Data
 
+# Project Management
+## Management in Trello Board
+The bulk of the Project Management is don on this Trello Board:
 
+- [ViTrello►V²Site.4G1.Configurator](https://trello.com/b/hAI95HDQ/v-site-4g1-configurator)
+
+### Concepts
+- Working from left to right. We close projects first on left side columns
+- Projects are grouped in columns
+- First Trello Card in Column explains what this columns is about
+- One Project is one Trello Card. If all tasks are completed it shows by green ticker sticker
+- Versions: Each Version has its own column
+- Trello Board is public, anyone can see, but only registered team members can edit
+
+### Flag Colors
+- Red: Urgent
+- Orange: Working on
+- Blue: Scheduled for next work
+
+
+## Management in Issues on GitHub
+### Benefits of using Issues on GitHub
+- When closing an issue it is easy to link to commit that is closing it
+- No need to have an additional Trello Account
+- Simpler system to filter cards (issues) than Trello
+
+### We may move all Management to Issues only
+Motivation is that one Management system provides a more consolidated view and less learning curve than two systems. We use Trello also for documentation, but actually the Wiki of GitHub does a better job at that too! We are now experiencing to use the Issue System for management and will see how this goes.
 
 
 # Reference
