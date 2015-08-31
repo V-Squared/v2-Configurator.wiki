@@ -72,3 +72,7 @@ V²Configurator has many dynamic views, with its foldaway user interface and wit
 Chapters to write about
 - Unit Testing
 - Integration Testing
+
+
+# Reference
+- [jQuery vs. AngularJS: A Comparison and Migration Walkthrough](https://www.airpair.com/angularjs/posts/jquery-angularjs-comparison-migration-walkthrough)
