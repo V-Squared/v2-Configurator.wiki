@@ -4,9 +4,9 @@
 ## Reference links to above stack
 |Web App |Styling | Dynamic Views | Data |
 |:------:|:------:|:-------------:|:----:|
-|[W3C Schools►HTML5][1]|[Home►Bootstrap][4]|[Home►AngularJS][6]|[Wikipedia►AJAX][7]|
-|[W3C Schools►CSS3][2] |[Home►jQuery][5]   |                   |[Home►JSON][8]     |
-|[W3C Schools►JavaScript][3]|              |                   |                   |
+|[W3C►HTML5][1]|[Home►Bootstrap][4]|[Home►AngularJS][6]|[Wikipedia►AJAX][7]|
+|[W3C►CSS3][2] |[Home►jQuery][5]   |                   |[Home►JSON][8]     |
+|[W3C►JavaScript][3]|              |                   |                   |
 
 [1]: http://www.w3schools.com/html/html5_intro.asp
 [2]: http://www.w3schools.com/css/default.asp
